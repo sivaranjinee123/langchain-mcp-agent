@@ -1,0 +1,15 @@
+# Virtual environment
+langchain-env/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
