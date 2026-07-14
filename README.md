@@ -149,12 +149,5 @@ This repository is a **learning project** created to explore Agentic AI concepts
 
 ---
 
-## 👩‍💻 Author
 
-**Sivaranjinee Srinivasan**
 
-- GitHub: https://github.com/sivaranjinee123
-
----
-
-⭐ If you found this repository helpful, consider giving it a star!
